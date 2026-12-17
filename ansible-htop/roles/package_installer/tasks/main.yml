@@ -1,0 +1,11 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for package_installer
+- name: Update apt cache
+  ansible.builtin.apt:
+    update_cache: yes
+
+- name: Install htop utility package
+  ansible.builtin.apt:
+    name: htop
+    state: present
